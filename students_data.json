@@ -1,0 +1,32 @@
+[
+    {
+        "student_name": "AKOGU CLINTON",
+        "student_score": 100,
+        "student_fee_status": "PAID",
+        "student_grade": "A"
+    },
+    {
+        "student_name": "LORD",
+        "student_score": 34,
+        "student_fee_status": "NOT FULLY PAID",
+        "student_grade": "E"
+    },
+    {
+        "student_name": "CHRISTOPHER",
+        "student_score": 109,
+        "student_fee_status": "PAID",
+        "student_grade": "F"
+    },
+    {
+        "student_name": "OBINA",
+        "student_score": 67,
+        "student_fee_status": "PAID",
+        "student_grade": "B"
+    },
+    {
+        "student_name": "DIVINE",
+        "student_score": 67,
+        "student_fee_status": "PAID",
+        "student_grade": "B"
+    }
+]
